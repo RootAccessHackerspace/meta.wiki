@@ -6,5 +6,5 @@ https://github.com/RootAccessHackerspace/k40-laser-scripts
 
 Manual: https://wiki.milwaukeemakerspace.org/_media/equipment/fslaser-40watt.pdf
 
-Noisbridge has docs from their old MLE-40:
+Noisebridge has docs from their old MLE-40:
 https://www.noisebridge.net/Laser_Cutter/Full_Spectrum_Laser_40W
