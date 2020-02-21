@@ -1,1 +1,1 @@
-Welcome to the meta wiki!
+Root Access is a community workspace for Fresno's hackers, crafters, coders, builders, DIYers, and artists.
