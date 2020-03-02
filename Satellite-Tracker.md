@@ -19,7 +19,8 @@ TODO
 
 ## Terminal based Dashboard:
 * https://wiki.satnogs.org/SatNOGS_Monitor
-In order to use our observation station:
+
+In order to view our observation station:
 `satnogs-monitor -s 1370`
 
 
