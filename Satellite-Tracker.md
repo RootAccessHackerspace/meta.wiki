@@ -17,5 +17,12 @@ Take a look at the official documentation on how to build:
 ## How to Schedule a Satellite with an existing system:
 TODO
 
+## Terminal based Dashboard:
+* https://wiki.satnogs.org/SatNOGS_Monitor
+In order to use our observation station:
+`satnogs-monitor -s 1370`
+
+
+
 
  
