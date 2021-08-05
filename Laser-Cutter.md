@@ -1,4 +1,4 @@
-# BOSSLaser LS-1630
+# BOSS Laser LS-1630
 
 The [LS-1630](https://www.bosslaser.com/boss-ls-1630.html) is a 105w CO2 laser. Coming Soon.
 
